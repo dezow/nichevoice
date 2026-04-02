@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 93%;
+    --accent: 262 52% 55%;
+    --accent-foreground: 262 52% 85%;
+    --muted: 0 0% 35%;
+    --border: 0 0% 20%;
+    --surface: 0 0% 10%;
+    --surface-2: 0 0% 13%;
+    --success: 152 56% 50%;
+    --error: 0 60% 60%;
+  }
+}
